@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Grace Feed</string>
+    <string name="freshrss" translatable="false">FreshRSS.org</string>
+    <string name="reader" translatable="false">Google Reader</string>
+    <string name="unofficial_launcher">Grace Launcher is an unofficial build</string>
+    <string name="ignore">Ignore</string>
+    <string name="appearance">Appearance</string>
+    <string name="original_mode">Article renderer</string>
+    <string name="mode_web">WebView</string>
+    <string name="mode_native">Native</string>
+    <string name="mode_web_hint">Render extracted articles with Android WebView</string>
+    <string name="mode_native_hint">Render extracted articles with native Android components</string>
+    <string name="article_unavailable">This article is no longer available.</string>
+    <string name="original_unavailable">Could not load the original page over HTTPS.</string>
+    <string name="no_article_text">Could not extract the article text from this page.</string>
+    <string name="feed_browser">Open in browser</string>
+    <string name="feed_share">Share article</string>
+    <string name="feed_link_error">Couldn’t open this link.</string>
+    <string name="accounts">Accounts</string>
+    <string name="language">Language</string>
+    <string name="about">About</string>
+    <string name="account_list">Account list</string>
+    <string name="add_account">Add account</string>
+    <string name="no_accounts">No accounts yet. Add a local account to subscribe to feeds or connect to a server.</string>
+    <string name="local">Local</string>
+    <string name="local_description">Manage subscriptions on this device</string>
+    <string name="fresh_description">Connect to your FreshRSS instance</string>
+    <string name="reader_description">Connect to a Google Reader API compatible server</string>
+    <string name="account_name">Account name</string>
+    <string name="server">Server URL</string>
+    <string name="username">Username</string>
+    <string name="api_password">API password</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="fresh_help">Use your FreshRSS server address and the API password set in your profile.</string>
+    <string name="reader_help">Use the API base URL and credentials from your RSS service. Google accounts are not supported.</string>
+    <string name="account_settings">Account settings</string>
+    <string name="synchronization">Sync</string>
+    <string name="sync_now">Sync now</string>
+    <string name="last_synced">Last synced %1$s</string>
+    <string name="never_synced">Not synced yet</string>
+    <string name="sync_frequency">Sync frequency</string>
+    <string name="wifi_only">Wi-Fi only</string>
+    <string name="charging_only">Only while charging</string>
+    <string name="sync_hint">These limits apply to automatic sync. You can sync manually at any time.</string>
+    <string name="archive">Keep archived articles for</string>
+    <string name="archive_description">After a successful sync, articles no longer listed by the source are archived. Choose how long to keep them on this device.</string>
+    <string name="data">Data</string>
+    <string name="export_opml">Export as OPML</string>
+    <string name="export_done">Subscriptions exported</string>
+    <string name="clear_articles">Clear articles</string>
+    <string name="clear_prompt">Remove all articles for “%1$s” from this device? Subscriptions will be kept. A future sync may download articles again.</string>
+    <string name="delete_account">Delete account</string>
+    <string name="delete_prompt">Remove “%1$s”, its subscriptions and articles from this device? This cannot be undone. Your server account will not change.</string>
+    <string name="subscriptions">Subscriptions</string>
+    <string name="add_feed">Add feed</string>
+    <string name="feed_url">Feed URL</string>
+    <string name="import_opml">Import OPML</string>
+    <string name="import_done">Added %1$s. Sync the account to download articles.</string>
+    <string name="remove_source">Remove feed</string>
+    <string name="remove_prompt">Remove “%1$s” and its articles from this device?</string>
+    <string name="remove">Remove</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="add">Add</string>
+    <string name="connect">Connect</string>
+    <string name="save">Save</string>
+    <string name="clear">Clear</string>
+    <string name="delete">Delete</string>
+    <string name="manual">Manually</string>
+    <string name="forever">Forever</string>
+    <string name="daily">Daily</string>
+    <string name="follow_system">Follow system</string>
+    <string name="about_description">A feed extension for Grace Launcher. Subscribe to websites locally or connect your RSS service.</string>
+    <string name="version">Version %1$s</string>
+    <string name="loading">Loading accounts…</string>
+    <string name="retry">Try again</string>
+    <string name="sync_done">Sync complete</string>
+    <string name="clear_done">Articles cleared</string>
+    <string name="delete_done">Account deleted</string>
+    <string name="err_auth">Could not sign in. Check your username and API password.</string>
+    <string name="err_network">Could not connect. Check the server address and network.</string>
+    <string name="err_format">Unsupported feed, server response or OPML file.</string>
+    <string name="err_partial">Some feeds failed to sync. Your saved articles are still available.</string>
+    <string name="err_url">Enter a valid HTTPS address.</string>
+    <string name="err_storage">Could not read or save the data. Please try again.</string>
+    <string name="err_duplicate">This feed is already in your subscriptions.</string>
+    <string name="err_picker">No document picker is available on this device.</string>
+    <plurals name="feed_count">
+        <item quantity="one">%1$d feed</item>
+        <item quantity="other">%1$d feeds</item>
+    </plurals>
+    <plurals name="article_count">
+        <item quantity="one">%1$d article</item>
+        <item quantity="other">%1$d articles</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">Every minute</item>
+        <item quantity="other">Every %1$d minutes</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">Every hour</item>
+        <item quantity="other">Every %1$d hours</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">1 day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+</resources>
